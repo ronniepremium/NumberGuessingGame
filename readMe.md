@@ -19,4 +19,5 @@ A Python game where you guess a random number between 0 and 9. Each number (0–
 - Error handling for invalid inputs.
 
 ## Author
-[Your Name or GitHub Username]
+
+ronniepremium
